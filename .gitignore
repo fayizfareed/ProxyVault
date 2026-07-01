@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Proxy data (large files - tracked for distribution)
+# proxies/*/NotTested/*.txt
+# proxies/*/Working/*.txt
+proxies_backup/
+
+# Cache/temp only
+*.cache
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+
+# Temporary
+*.tmp
+*.temp

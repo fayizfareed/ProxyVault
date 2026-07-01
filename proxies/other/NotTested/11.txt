@@ -1,0 +1,12 @@
+socks://VDJjbE0wUWxNMFE2Og@121.169.46.116:1090
+socks://Og@147.45.146.97:1080
+socks://Og@152.53.137.180:1081
+socks://bkVQV3NzZVZpOkVwaXI5eExqZg@193.93.168.145:64507
+socks://Og@5.255.123.162:1080
+socks://Og==@5.255.99.75:1080
+socks://Og@65.109.29.104:1080
+socks://UjM4WWNqMWJuR1F0RldQN2NMVU1neUdDOlRlbDZAU29vblRlYW0@fi-esp.pvdata.host:1080
+socks://UjM4WWNqMWJuR1F0RldQN2NMVU1neUdDOlRlbDZAU29vblRlYW0@hu-bud.pvdata.host:1080
+socks://UjM4WWNqMWJuR1F0RldQN2NMVU1neUdDOlRlbDZAU29vblRlYW0@pl-tor.pvdata.host:1080
+socks://UjM4WWNqMWJuR1F0RldQN2NMVU1neUdDOlRlbDZAU29vblRlYW0@ro-buk.pvdata.host:1080
+socks://UjM4WWNqMWJuR1F0RldQN2NMVU1neUdDOlRlbDZAU29vblRlYW0@ua-nik.pvdata.host:1080
