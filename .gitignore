@@ -27,6 +27,7 @@ proxies_backup/
 *.cache
 __pycache__/
 *.py[cod]
+*.checkpoint.json
 
 # Logs
 *.log
